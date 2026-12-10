@@ -9,6 +9,8 @@ The objective was to clean and organize the dataset, perform exploratory data an
 ## Dataset Description
 The dataset, titled *Amazon Sales Data*, contains product information, pricing details, discount percentages, ratings, and customer review information.
 
+**Source:** Amazon Sales Data - Kaggle (https://www.kaggle.com/datasets/karkavelrajaj/amazon-sales-dataset)
+
 ### Dataset Statistics:
 - Total records: 1,465
 - Total columns: 16
